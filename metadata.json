@@ -1,0 +1,6 @@
+{
+  "name": "Supabase n8n Admin Dashboard",
+  "description": "An administrative control panel to manage, view, analyze, and automate Supabase table entries using n8n workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
